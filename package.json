@@ -1,0 +1,14 @@
+{
+  "name": "focuse",
+  "private": true,
+  "packageManager": "pnpm@10.34.9",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "pnpm --filter @focuse/web dev",
+    "build": "pnpm --filter @focuse/web build",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "db:generate": "pnpm --filter @focuse/db generate",
+    "db:migrate": "pnpm --filter @focuse/db migrate"
+  }
+}
